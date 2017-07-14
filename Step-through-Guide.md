@@ -22,8 +22,8 @@ https://pypi.python.org/pypi/bng-latlon
 	BNG.__next__()
 
 	#Get the output file ready
-        #NB: in python2 you need to open in binary mode ('wb+'). In Python 3 you instead specify (newline='')
-        #Details: https://stackoverflow.com/questions/3348460/csv-file-written-with-python-has-blank-lines-between-each-row
+    #NB: in python2 you need to open in binary mode ('wb+'). In Python 3 you instead specify (newline='')
+    #https://stackoverflow.com/questions/3348460/csv-file-written-with-python-has-blank-lines-between-each-row
 	outputFile = open('BNGandLatLon.csv', 'w+',newline='') 
 	output=csv.writer(outputFile,delimiter=',')
 	output.writerow(['Lat', 'Lon', 'E', 'N'])
