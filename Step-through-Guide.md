@@ -26,6 +26,7 @@ https://pypi.python.org/pypi/bng-latlon
     #https://stackoverflow.com/questions/3348460/csv-file-written-with-python-has-blank-lines-between-each-row
     #Solution Option 1: In Python 3 you specify (newline='')
     #Solution Option 2: In Python 2 you need to open in binary mode ('wb+')
+
 	outputFile = open('BNGandLatLon.csv', 'w+',newline='') 
 	output=csv.writer(outputFile,delimiter=',')
 	output.writerow(['Lat', 'Lon', 'E', 'N'])
