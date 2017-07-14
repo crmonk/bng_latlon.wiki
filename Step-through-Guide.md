@@ -1,5 +1,7 @@
 ## Problem: 
-Converting a CSV of BNG (UK OS Map Easting/Northing coordinates) into lat/lon coordinates accepted by the Google API. This was in the data migration stage.
+Converting a CSV of BNG (UK OS Map Easting/Northing coordinates) into lat/lon coordinates accepted by the Google Maps API.
+
+This was part of the transformation required when migrating data from an ERP system into FieldAware's Field Service Management SAAS solution. The target object was the FieldAware Location object which stores latitude and longitude and leverages the Google Maps API. The source data (CSV) had UK Grid Reference (not used), as well as UK Easting and Northing coordinates.
 
 ## Inspecting/ Comparing Coordinates on map:
 https://www.gridreferencefinder.com/
