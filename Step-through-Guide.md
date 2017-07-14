@@ -12,7 +12,7 @@ https://pypi.python.org/pypi/bng-latlon
 
     pip3 install bng-latlon
 
-## Windows 10 - Python Script for Converting Coordinates in CSV input file
+## Windows 10 - Python 3 Script for Converting Coordinates in CSV input file
 
 	from bng_to_latlon import OSGB36toWGS84
 	import csv
@@ -22,7 +22,8 @@ https://pypi.python.org/pypi/bng-latlon
 	BNG.__next__()
 
 	#Get the output file ready
-    #NB: in python2 you need to open in binary mode ('wb+'). In Python 3 you instead specify (newline='')
+    #Note: In Python 3 you instead specify (newline='')
+    #Note: In Python 2 you need to open in binary mode ('wb+'). 
     #https://stackoverflow.com/questions/3348460/csv-file-written-with-python-has-blank-lines-between-each-row
 	outputFile = open('BNGandLatLon.csv', 'w+',newline='') 
 	output=csv.writer(outputFile,delimiter=',')
