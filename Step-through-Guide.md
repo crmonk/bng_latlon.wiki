@@ -11,3 +11,24 @@ http://www.hannahfry.co.uk/blog/2012/02/01/converting-british-national-grid-to-l
 https://pypi.python.org/pypi/bng-latlon
 
     pip3 install bng-latlon
+
+## Python Script for Converting Coordinates in CSV input file
+
+	from bng_to_latlon import OSGB36toWGS84
+	import csv
+
+	#Read in from a file
+	BNG = csv.reader(open('BNGcoordinates.csv', 'rU'), delimiter = ',')
+	BNG.__next__()
+
+	#Get the output file ready
+	outputFile = open('BNGandLatLon.csv', 'w+',newline='')
+	output=csv.writer(outputFile,delimiter=',')
+	output.writerow(['Lat', 'Lon', 'E', 'N'])
+
+	#Loop through the data
+	for E,N in BNG:
+		lat, lon = OSGB36toWGS84(float(E), float(N))
+		output.writerow([str(lat), str(lon), str(E), str(N)])
+	#Close the output file
+	outputFile.close()
