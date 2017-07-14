@@ -19,7 +19,7 @@ https://pypi.python.org/pypi/bng-latlon
 
 	#Read in from a file
 	BNG = csv.reader(open('BNGcoordinates.csv', 'rU'), delimiter = ',')
-	BNG.__next__() #Added underscores to access Python 3 Interator method 'next', unlike Python 2
+	BNG.__next__() #'__next__' was seemingly formerly 'next' in Python2
 
 	#Get the output file ready
     #Issue encountered:
